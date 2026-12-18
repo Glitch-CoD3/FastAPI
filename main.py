@@ -26,7 +26,6 @@ def students():
 
 """
 Path parameters example: /students/1001
-
 """
 @app.get('/students/{student_id}')
 def get_student(student_id: str = Path (..., 
@@ -43,7 +42,6 @@ def get_student(student_id: str = Path (...,
 
 """
 Query parameters example: /filter?department=CSE
-
 """
 @app.get('/filter')
 def filter_students(department: str = Query(None,
